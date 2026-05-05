@@ -55,3 +55,21 @@ a otros colaboradores.
 - Rama visualizaciones: boxplot de colesterol agregado.
 - Rama estadisticas: resumen por grupo de edad agregado.
 
+## Historial final del proyecto
+
+*   d88686a (HEAD -> master) merge: integrar visualizaciones y estadisticas en main
+|\  
+| * 6a05f73 (feature/estadisticas) docs: registrar cambio en README rama estadisticas
+| * 5b6a102 feat: agregar resumen estadistico por grupo de edad
+* | 7220df6 (feature/visualizaciones) docs: registrar cambio en README rama visualizaciones
+* | ff4220a feat: agregar boxplot de colesterol por condicion
+|/  
+* 304753d docs: documentar correccion de historial en README
+* 3dcbf67 docs: agregar resultado clave del EDA en README
+* 0c70d96 docs: registrar historial de fase 1 en README
+* 70a7aee feat: analisis exploratorio con tres visualizaciones
+* c9e2d20 feat: limpieza de valores invalidos y duplicados
+* 9712cfd feat: inspeccion inicial del dataset
+* 14e6ba2 feat: cargar dataset cardiovascular desde UCI
+* cea456b chore: agregar notebook principal del pipeline
+* 39d3a8e chore: inicializar estructura del proyecto
