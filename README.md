@@ -37,3 +37,6 @@ c9e2d20 feat: limpieza de valores invalidos y duplicados
 cea456b chore: agregar notebook principal del pipeline
 39d3a8e chore: inicializar estructura del proyecto
 
+
+## Resultado clave
+El 45.9% de los pacientes del dataset presenta enfermedad cardíaca.
