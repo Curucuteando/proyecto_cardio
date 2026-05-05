@@ -28,3 +28,12 @@ Los datos se descargan automáticamente en la primera celda.
     main.ipynb      Notebook principal del pipeline
     README.md       Descripción del proyecto
     .gitignore      Archivos excluidos del control de versiones
+
+## Historial de la Fase 1
+70a7aee (HEAD -> master) feat: analisis exploratorio con tres visualizaciones
+c9e2d20 feat: limpieza de valores invalidos y duplicados
+9712cfd feat: inspeccion inicial del dataset
+14e6ba2 feat: cargar dataset cardiovascular desde UCI
+cea456b chore: agregar notebook principal del pipeline
+39d3a8e chore: inicializar estructura del proyecto
+
